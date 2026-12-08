@@ -87,7 +87,7 @@ export default function ThankYouSection() {
           </p>
 
           <p className="montserrat font-semibold text-[14px] text-[#806C35] mt-1">
-            8th of December 2026
+            13th of December 2026
           </p>
 
           <div className="mt-7">
